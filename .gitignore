@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.wrangler/
+*.log
+
+src/config/devCredentials.local.ts
+docs/USER_CREDENTIALS.md
